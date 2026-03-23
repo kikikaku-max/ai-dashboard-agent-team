@@ -1,0 +1,116 @@
+===================================
+KikiTrades — YouTube Long-form Outline
+===================================
+หัวข้อ: Stagflation คืออะไร? ทำไมเทรดเดอร์ Forex ปี 2026 ต้องรู้จักคำนี้
+ความยาว: ~10-12 นาที
+วันที่: 21 มีนาคม 2026
+===================================
+
+SUGGESTED TITLE (max 60 chars):
+Stagflation คืออะไร? เทรดเดอร์ Forex 2026 ต้องรู้!
+
+DESCRIPTION (2 บรรทัดแรกสำคัญสุด — SEO):
+Stagflation คืออะไร? ทำไมปี 2026 เทรดเดอร์ Forex ต้องรู้จักคำนี้? สอนแนวคิด Stagflation อธิบายง่าย พร้อมวิธีเตรียมตัวสำหรับตลาดผันผวน
+
+KikiTrades สอนเทรด Forex แบบเข้าใจง่าย เน้นเอาไปใช้ได้จริง
+
+⚠️ การเทรด Forex มีความเสี่ยง อาจขาดทุนได้ ควรศึกษาให้ดีก่อนลงทุนด้วยเงินจริง เนื้อหาในวิดีโอนี้เป็นการศึกษาเท่านั้น ไม่ใช่คำแนะนำในการลงทุน
+
+Timestamps:
+0:00 เกิดอะไรขึ้นกับเศรษฐกิจตอนนี้?
+1:30 Stagflation คืออะไร? (อธิบายง่ายๆ)
+3:00 ทำไม Stagflation น่ากลัวกว่า Recession?
+4:30 สัญญาณ Stagflation ปี 2026
+6:30 คู่เงินไหนได้ คู่ไหนเสีย?
+8:30 5 วิธีเตรียมตัวสำหรับเทรดเดอร์
+10:30 บทเรียนจากยุค 1970s
+11:30 สรุปและ Key Takeaway
+
+TAGS (max 500 chars):
+stagflation, stagflation คืออะไร, สอนเทรด forex, forex 2026, เงินเฟ้อ, inflation forex, เศรษฐกิจ 2026, kikitrades, สอนเทรด, forex education, forex ไทย, gold stagflation, ทองคำ, position sizing, risk management forex, เทรดเดอร์มือใหม่, fed interest rate, core pce, oil price forex, เทรด forex
+
+THUMBNAIL CONCEPT:
+- พื้นหลัง: กราฟ candlestick สีแดงลง + ลูกศรราคาสินค้าขึ้นสีส้ม
+- Text หลัก: "STAGFLATION" ตัวใหญ่สีขาว/แดง
+- Text รอง: "เศรษฐกิจแย่ + ของแพง" สีเหลือง
+- มุมล่าง: โลโก้ KikiTrades
+- สไตล์: โทนมืด ดูจริงจัง สร้างความสนใจ
+
+===================================
+SCRIPT OUTLINE
+===================================
+
+[0:00-1:30] INTRO — HOOK + CONTEXT
+---
+Talking points:
+- เปิดด้วยคำถาม: "ถ้าเศรษฐกิจแย่ลง ของควรจะถูกลงใช่ไหมครับ? แต่ถ้าเศรษฐกิจแย่ลง แต่ของกลับแพงขึ้นล่ะ?"
+- สรุปสถานการณ์ปัจจุบัน: น้ำมัน >$100, ทอง $5,000, Fed ติดกับดัก
+- บอกว่าวิดีโอนี้จะสอนอะไร: "วันนี้จะอธิบายว่า Stagflation คืออะไร กระทบ Forex ยังไง และเทรดเดอร์ต้องเตรียมตัวยังไง"
+[B-ROLL: ภาพหน้าข่าว inflation / oil price / Fed meeting]
+
+[1:30-3:00] SECTION 1 — STAGFLATION คืออะไร?
+---
+Talking points:
+- Stagflation = Stagnation + Inflation
+- อธิบายด้วยอุปมา "รถยนต์": เครื่องร้อน + รถวิ่งช้า
+- 3 องค์ประกอบ: เศรษฐกิจชะลอ + เงินเฟ้อสูง + ว่างงานเพิ่ม
+- คำนี้มาจากนักการเมืองอังกฤษในยุค 1960s
+[TEXT ON SCREEN: Diagram 3 วงกลมซ้อนกัน]
+
+[3:00-4:30] SECTION 2 — ทำไมมันน่ากลัวกว่า RECESSION?
+---
+Talking points:
+- Recession ธรรมดา: เศรษฐกิจแย่ → ลดดอกเบี้ย → กระตุ้น → ฟื้นตัว
+- Stagflation: ลดดอกเบี้ย → เงินเฟ้อพุ่งหนัก / ขึ้นดอกเบี้ย → เศรษฐกิจพังหนักขึ้น
+- "ธนาคารกลางติดกับดัก — ไม่มีทางออกง่ายๆ"
+- เปรียบเทียบ: recession เหมือนไข้หวัด รักษาได้ แต่ stagflation เหมือนโรคที่ต้องเลือกว่าจะรักษาอาการไหนก่อน
+[CHART: เปรียบเทียบ Recession vs Stagflation]
+
+[4:30-6:30] SECTION 3 — สัญญาณ STAGFLATION ปี 2026
+---
+Talking points:
+- ฝั่งเงินเฟ้อ: Core PCE 2.7%, น้ำมัน >$100, ทอง ATH $5,000
+- ฝั่งเศรษฐกิจ: GDP forecast ลดลง, ตลาดแรงงานอ่อนตัว
+- Fed Hawkish Hold — Dot Plot ลดเหลือ 2 cuts
+- นักวิเคราะห์เริ่มใช้คำว่า "stagflation lite"
+- ย้ำ: ยังไม่ได้เป็น stagflation เต็มตัว แต่สัญญาณเริ่มชัด — ต้องเตรียมตัว
+[B-ROLL: ภาพ FOMC statement / Economic data / Oil chart]
+
+[6:30-8:30] SECTION 4 — คู่เงินไหนได้ คู่ไหนเสีย?
+---
+Talking points:
+- ได้ประโยชน์: Gold (safe haven เบอร์ 1, ยุค 70s ขึ้น 500%), CHF, commodity currencies (AUD, CAD)
+- เสียเปรียบ: USD (ระยะยาว), EM currencies, Bond prices
+- ข้อระวัง: JPY ปกติเป็น safe haven แต่ปี 2026 มี carry trade factor
+- ย้ำ: นี่คือ "แนวโน้ม" ไม่ใช่ signal — ต้องดู price action ประกอบเสมอ
+[CHART: ตาราง Winners vs Losers]
+
+[8:30-10:30] SECTION 5 — 5 วิธีเตรียมตัวสำหรับเทรดเดอร์
+---
+Talking points:
+1. ลด Position Size — จาก 2% เหลือ 1% ต่อไม้
+2. เน้นคู่เงินที่มี trend ชัด — หลีกเลี่ยง sideway pairs
+3. ดู Gold เป็นเข็มทิศ — Gold ขึ้น = ตลาดยังกลัว
+4. ติดตาม CPI, Core PCE, GDP, NFP ใกล้ชิด
+5. อย่า Over-trade — "ไม่เทรด" ก็เป็นกลยุทธ์ที่ดี
+[TEXT ON SCREEN: 5 ข้อ แสดงทีละข้อ]
+
+[10:30-11:30] SECTION 6 — บทเรียนจากยุค 1970s
+---
+Talking points:
+- OPEC oil crisis → เงินเฟ้อทะลุ 10% + เศรษฐกิจหดตัว
+- ทองขึ้น 500% ในช่วง 1971-1980
+- Paul Volcker ขึ้นดอกเบี้ยเกือบ 20% เพื่อฆ่าเงินเฟ้อ
+- บทเรียน: Stagflation ไม่จบเร็ว — เทรดเดอร์ต้องคิดระยะยาว
+[B-ROLL: ภาพประวัติศาสตร์ / กราฟย้อนหลังยุค 70s]
+
+[11:30-12:00] OUTRO — สรุป + CTA
+---
+Talking points:
+- "Stagflation ไม่ใช่สิ่งที่ต้องกลัว แต่ต้องเข้าใจ"
+- Key takeaway: เตรียมตัว ไม่ใช่ทำนาย
+- ⚠️ Risk disclaimer
+- CTA: "ถ้าชอบวิดีโอนี้ กดไลค์ กด Subscribe เปิดกระดิ่ง แล้วเจอกันวิดีโอหน้าครับ"
+[TEXT ON SCREEN: SUBSCRIBE + กระดิ่ง]
+
+===================================

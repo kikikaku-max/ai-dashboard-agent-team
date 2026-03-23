@@ -1,0 +1,112 @@
+========================================
+YOUTUBE LONG-FORM VIDEO OUTLINE
+หัวข้อ: น้ำมัน $100 กระทบ Forex ยังไง? คู่เงินไหนได้-เสีย (อธิบายครบทุกอย่าง)
+ความยาวเป้าหมาย: 10-12 นาที
+========================================
+
+SUGGESTED TITLE (YouTube):
+"น้ำมัน $100 กระทบ Forex ยังไง? คู่เงินไหนได้ คู่ไหนเสีย [อธิบายครบ 2026]"
+(62 chars — fit ใน YouTube search)
+
+DESCRIPTION (2 บรรทัดแรกต้องมี keyword):
+น้ำมันทะลุ $100 ต่อบาร์เรลแล้ว! ในวิดีโอนี้ Kiki จะอธิบายให้เข้าใจว่าราคาน้ำมันกระทบ Forex ยังไง คู่เงินไหนได้ประโยชน์ คู่ไหนเสีย และวิธีดู Oil Correlation ในชีวิตจริง
+เหมาะสำหรับเทรดเดอร์ทุกระดับที่อยากเข้าใจ Fundamental Analysis เชิงลึก
+
+⏰ Timestamps อยู่ด้านล่าง 👇
+📌 ติดตาม KikiTrades: [ลิงก์ Subscribe]
+⚠️ การเทรด Forex มีความเสี่ยง อาจขาดทุนได้ ข้อมูลนี้เพื่อการศึกษาเท่านั้น
+
+TAGS:
+น้ำมันกับForex, OilForex, USDCAD, ราคาน้ำมัน, ForexTH, สอนเทรด, KikiTrades, ForexEducation, Correlation, CAD, NOK, JPY, AnalysisForex, เทรดForex, Commodity Currency, Oil Price Forex, Fundamental Analysis, เทรดเดอร์มือใหม่, ForexThailand, OilCorrelation
+
+THUMBNAIL CONCEPT:
+- Background: กราฟน้ำมัน (WTI) ขึ้นแรง สีส้ม/แดง
+- ซ้าย: ธง CAD + ลูกศรขึ้น สีเขียว (ข้อความ "ได้!")
+- ขวา: ธง JPY + ลูกศรลง สีแดง (ข้อความ "เสีย!")
+- ตัวเลข "$100" ขนาดใหญ่ตรงกลาง
+- Logo KikiTrades มุมขวาล่าง
+
+========================================
+VIDEO OUTLINE WITH TIMESTAMPS
+========================================
+
+[00:00 - 00:45] INTRO & HOOK
+- เปิดด้วยข่าว: "น้ำมันทะลุ $100 ต่อบาร์เรลแล้ว — นี่คือ milestone ที่เทรดเดอร์ Forex ต้องสนใจ"
+- Preview สิ่งที่จะสอนวันนี้: Logic พื้นฐาน + คู่เงินที่ได้ + คู่เงินที่เสีย + วิธีดูจริงใน MT4
+- บอกว่าจะมี Cheat Sheet ให้ด้วย
+- [TEXT ON SCREEN: Oil $100 | Forex | Who Wins? Who Loses?]
+
+[00:45 - 02:30] ทำไมน้ำมันถึงมีผลต่อ Forex? (Foundation)
+- พูดถึง Petrodollar: น้ำมันตั้งราคาเป็น USD → ทุกประเทศต้องมี USD ในการซื้อน้ำมัน
+- แนะนำ concept: Oil Exporter vs Oil Importer
+  - Exporter: แคนาดา, นอร์เวย์, เม็กซิโก, รัสเซีย
+  - Importer: ญี่ปุ่น, อินเดีย, ยุโรป, ไทย (ใช่ เราก็นำเข้าด้วย!)
+- พูดถึง Inflation Connection: น้ำมันแพง → ต้นทุนขนส่งสูง → เงินเฟ้อ → Central Bank policy
+- [CHART: แผนภาพ Oil → Impact Channels]
+
+[02:30 - 04:30] คู่เงินที่ "ได้ประโยชน์" เมื่อน้ำมันแพง
+- CAD อธิบายในเชิงลึก:
+  - Alberta oil sands คืออะไร, สัดส่วน oil ต่อ GDP แคนาดา
+  - Show chart: USD/CAD vs Oil overlay ย้อนหลัง 1-2 ปี — เห็น correlation ชัด
+  - บอกว่า correlation ไม่ perfect แต่มีนัยสำคัญ
+- NOK:
+  - นอร์เวย์มี Sovereign Wealth Fund ใหญ่ที่สุดในโลก (> $1.7 trillion) จากน้ำมัน
+  - EUR/NOK เคลื่อนไหวอย่างไร
+- MXN กล่าวถึงสั้นๆ: เม็กซิโก, PEMEX
+- [CHART: USD/CAD daily chart เปรียบเทียบกับ OIL]
+
+[04:30 - 06:30] คู่เงินที่ "เสียประโยชน์" เมื่อน้ำมันแพง
+- JPY อธิบายละเอียด:
+  - ญี่ปุ่น import พลังงาน ~90% หลัง Fukushima 2011
+  - Oil แพง → Trade deficit → ต้องขาย JPY ซื้อ USD ซื้อ oil → JPY อ่อน
+  - Show chart: USD/JPY vs Oil correlation
+  - ⚠️ SPECIAL NOTE ช่วงนี้: JPY safe haven + oil importer = conflicting forces
+    อธิบายวิธีอ่านสถานการณ์นี้
+- INR:
+  - อินเดีย import oil ~85%
+  - USD/INR มักขึ้นตามน้ำมัน
+- EUR: อธิบายว่าผลกระทบซับซ้อนกว่า เพราะ ECB active
+- [CHART: USD/JPY vs Oil — พร้อมชี้ช่วงที่ correlation diverge]
+
+[06:30 - 08:30] วิธีดู Oil Correlation จริงใน MT4/MT5
+- [SCREEN SHARE: MT4/MT5]
+- วิธีเปิด Overlay Chart: ดึง OILWTI/OIL ใส่ใน window เดียวกับ USD/CAD
+- Correlation Matrix: หาใน Market Watch → Symbols → เช็คตัวเลข
+  - ค่าใกล้ -1.0 = inverse correlation สูง (อย่างเช่น USD/CAD กับ OIL)
+  - ค่าใกล้ +1.0 = direct correlation สูง
+- EIA Inventory Report: บอกวิธีดูใน Forex Factory Calendar
+  - วันพุธทุกสัปดาห์ ~22:30 น. ไทย (หรือ 21:30 ช่วง DST)
+  - Actual < Expected → น้ำมันขึ้น → จับตา USD/CAD
+- [SCREEN: Forex Factory Calendar — ชี้ EIA event]
+
+[08:30 - 09:30] สถานการณ์ปัจจุบัน: US-Iran + Oil $100 + FOMC พร้อมกัน
+- อธิบายว่าตอนนี้มี multiple forces:
+  1. Oil $100 → CAD แข็ง, JPY อ่อน (fundamentals)
+  2. Geopolitical → USD แข็ง, JPY แข็ง (safe haven)
+  3. FOMC วันนี้ (17-18 มี.ค.) → ผลต่อ USD ทั้งหมด
+- สอนวิธีคิดเมื่อมี conflicting signals: รอให้ชัดขึ้นก่อน หรือ size เล็กลง
+- [CHART: DXY + Oil + USD/CAD เปรียบกัน]
+
+[09:30 - 10:30] Cheat Sheet & Action Items
+- สรุป Table: สถานการณ์ → คู่เงิน → ทิศทาง
+- 3 Action items สำหรับสัปดาห์นี้:
+  1. เพิ่ม EIA Inventory ใน calendar ทุกวันพุธ
+  2. เปิด Overlay Chart USD/CAD กับ OIL ใน MT4/5
+  3. ถ้าเทรด JPY ช่วงนี้ — size เล็กลงก่อน รอทิศทางชัดขึ้น
+
+[10:30 - 11:00] OUTRO & CTA
+- Risk Warning อ่านอย่างชัดเจน: "การเทรด Forex มีความเสี่ยง อาจขาดทุนได้ ข้อมูลนี้เพื่อการศึกษาเท่านั้น"
+- Subscribe + กด Bell
+- บอก upcoming video: "สัปดาห์หน้าเราจะมาดูเรื่อง Safe Haven — ทำไม JPY กับ Gold ขึ้นพร้อมกันตอนสงคราม"
+- [END SCREEN: Subscribe button + Playlist]
+
+========================================
+PRODUCTION CHECKLIST
+========================================
+[ ] ถ่ายหน้ากล้อง (talking head) ตรง intro, section headers, outro
+[ ] Screen record: MT4/MT5 section (06:30-08:30)
+[ ] เตรียม charts: USD/CAD overlay OIL, USD/JPY overlay OIL, DXY comparison
+[ ] เตรียม infographic: Oil Exporter vs Importer แผนภาพ
+[ ] เตรียม Cheat Sheet graphic สำหรับ 09:30 section
+[ ] บันทึก 1080p อย่างน้อย, prefer 4K
+[ ] ใส่ Subtitles ภาษาไทย

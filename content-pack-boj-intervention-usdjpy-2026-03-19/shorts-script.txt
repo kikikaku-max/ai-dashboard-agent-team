@@ -1,0 +1,94 @@
+===================================
+KIKITRADES — SHORTS / TIKTOK SCRIPT
+===================================
+หัวข้อ: USD/JPY แตะ 159 — BOJ จะแทรกแซงอีกไหม?
+ความยาว: ~50 วินาที
+วันที่: 19 มีนาคม 2026
+
+===================================
+SUGGESTED TITLE
+===================================
+YouTube Shorts: "USD/JPY 159 ⚠️ BOJ เตรียมแทรกแซง? สิ่งที่เทรดเดอร์ต้องรู้"
+TikTok: "USD/JPY 159 แล้ว 😱 BOJ จะขายดอลลาร์อีกไหม?"
+
+===================================
+SCRIPT
+===================================
+
+[0:00-0:03] HOOK
+[TEXT ON SCREEN: USD/JPY แตะ 159 ⚠️]
+[B-ROLL: กราฟ USD/JPY ที่วิ่งขึ้นมาถึง 159]
+
+"USD/JPY แตะ 159 แล้วครับ — ครั้งสุดท้ายที่มาถึงจุดนี้ BOJ ใช้เงินแสนล้านเหรียญเข้าแทรกแซง"
+
+[0:03-0:08] CONTEXT
+[TEXT ON SCREEN: ปี 2024 BOJ ใช้ ~$100 Billion]
+[B-ROLL: ภาพข่าว BOJ intervention 2024]
+
+"ในปี 2024 ตอน USD/JPY แตะ 158-160 BOJ ขาย Dollar ซื้อเยนกว่าแสนล้านเหรียญ ราคาร่วงหลายร้อย pip ในไม่กี่ชั่วโมง"
+
+[0:08-0:20] CORE INSIGHT
+[TEXT ON SCREEN: 3 ขั้นตอนก่อน Intervention]
+
+"ก่อนที่ BOJ จะแทรกแซงจริง จะมี 3 ขั้นตอนครับ"
+
+[TEXT ON SCREEN: 1. Verbal Warning ✅ เกิดแล้ว]
+"หนึ่ง — เตือนด้วยคำพูด ซึ่งเกิดแล้ว"
+
+[TEXT ON SCREEN: 2. Rate Check ⏳ จับตา]
+"สอง — เช็คอัตราแลกเปลี่ยนจากธนาคาร"
+
+[TEXT ON SCREEN: 3. Intervention จริง 💥]
+"สาม — เข้าแทรกแซงจริง ราคาวิ่งรุนแรง"
+
+[0:20-0:40] WHAT TO DO
+[TEXT ON SCREEN: สิ่งที่ต้องทำตอนนี้]
+[B-ROLL: ภาพหน้าจอ MT4/MT5 ตั้ง Stop Loss]
+
+"สิ่งที่เทรดเดอร์ต้องทำตอนนี้"
+
+[TEXT ON SCREEN: ✅ ตั้ง Stop Loss ทุกออเดอร์ JPY]
+"ตั้ง Stop Loss ทุกออเดอร์ที่มี JPY"
+
+[TEXT ON SCREEN: ✅ ลด Position Size ลงครึ่งหนึ่ง]
+"ลดขนาดออเดอร์ลง"
+
+[TEXT ON SCREEN: ✅ มือใหม่ → นั่งดูก่อน]
+"และถ้าเป็นมือใหม่ — นั่งดูก่อนก็ได้ครับ ไม่เทรดก็เป็นกลยุทธ์ที่ดี"
+
+[0:40-0:50] CTA
+[TEXT ON SCREEN: Follow @KikiTrades 📚]
+[B-ROLL: โลโก้ KikiTrades]
+
+"จำไว้ — เตรียมตัว ไม่ใช่ทำนาย ครับ Follow KikiTrades เพื่อเรียนรู้ Forex ทุกวัน"
+
+[TEXT ON SCREEN: ⚠️ Forex มีความเสี่ยง ศึกษาก่อนลงทุนจริง]
+
+===================================
+HASHTAGS
+===================================
+YouTube Shorts: #KikiTrades #สอนเทรด #ForexEducation #USDJPY #BOJ #Intervention #Forex #Shorts
+TikTok: #KikiTrades #forex #สอนเทรด #USDJPY #BOJ #เยน #fyp #foryou #trading #เทรดForex
+
+===================================
+UPLOAD SETTINGS
+===================================
+YouTube Shorts:
+- Category: Education
+- Visibility: Public
+- Shorts-friendly title (< 60 chars)
+
+TikTok:
+- Privacy: Public (ถ้าผ่าน audit) / SELF_ONLY (ถ้ายังไม่ผ่าน)
+- Allow comments: Yes
+- Allow duet: Yes
+- Allow stitch: Yes
+
+===================================
+NOTES FOR RECORDING
+===================================
+- พูดเร็วพอประมาณ เน้นชัดถ้อยชัดคำ
+- ใช้มือชี้ text on screen ขณะพูด
+- ทำหน้าตกใจเล็กน้อยตอน hook
+- ตัดไปกราฟจริงตอนพูดเรื่อง price level
+- ใช้ effect zoom-in ตอนพูดถึง "แสนล้านเหรียญ"

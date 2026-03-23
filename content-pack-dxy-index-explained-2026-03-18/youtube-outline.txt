@@ -1,0 +1,74 @@
+🎬 KikiTrades — YouTube Long-form Video Outline
+หัวข้อ: Dollar แข็ง = คู่เงินทุกคู่เจ็บ? เข้าใจ DXY Index ครั้งเดียวเทรดได้ทุกคู่เงิน
+ความยาว: ~10-12 นาที
+========================================
+
+[0:00-0:30] HOOK — เปิดด้วย Pain Point
+"สัปดาห์นี้ DXY ทำ High 10 เดือน ใครเปิดกลุ่ม Forex ไหนก็เจอคำว่า DXY แต่ถ้าถามว่า DXY คืออะไร คนเทรดจริงกลับอธิบายไม่ได้ วันนี้ Kiki จะอธิบายให้ฟังครบจบ เข้าใจครั้งเดียว เทรดได้ทุกคู่เงิน"
+[B-ROLL: กราฟ DXY พุ่ง, screenshots จากกลุ่ม forex]
+
+[0:30-2:00] SECTION 1 — DXY คืออะไร?
+- "เทอร์โมมิเตอร์" วัดความแข็งของ USD เทียบกับ 6 สกุลเงิน
+- ดูแลโดย ICE (Intercontinental Exchange)
+- DXY ขึ้น = ดอลลาร์แข็ง / DXY ลง = ดอลลาร์อ่อน
+- เปรียบเทียบ: เหมือนดู SET Index รู้ภาพรวมตลาดหุ้นไทย DXY ก็รู้ภาพรวมดอลลาร์
+[CHART: กราฟ DXY 1 ปี]
+
+[2:00-4:00] SECTION 2 — ตะกร้า 6 สกุลเงิน + น้ำหนัก
+- EUR 57.6% — ใหญ่กว่าที่เหลือรวมกัน!
+- JPY 13.6%, GBP 11.9%, CAD 9.1%, SEK 4.2%, CHF 3.6%
+- ทำไม EUR ใหญ่ขนาดนี้? → ประวัติ: DXY เริ่มปี 1973 / EUR แทน 11 สกุลเงินยุโรป
+- Visual: Pie chart แบ่งน้ำหนัก พร้อมธงชาติ
+[TEXT ON SCREEN: ตาราง น้ำหนักแต่ละสกุลเงิน]
+
+[4:00-6:30] SECTION 3 — 3 วิธีใช้ DXY กับการเทรดจริง
+วิธีที่ 1: ใช้เป็น Filter
+- ก่อน Short EUR/USD → ดู DXY ขึ้นไหม? ถ้าขึ้น = ทิศทางเดียวกัน มั่นใจขึ้น
+- ตัวอย่าง: แสดง Chart DXY กับ EUR/USD เทียบกัน
+[CHART: DXY vs EUR/USD overlay]
+
+วิธีที่ 2: ดู Big Picture (Risk-On / Risk-Off)
+- DXY แข็ง → risk-off คนหนีเข้าดอลลาร์
+- DXY อ่อน → risk-on เงินไหลออกจากดอลลาร์
+[CHART: DXY vs S&P500 correlation]
+
+วิธีที่ 3: Correlation กับคู่เงิน
+- DXY ขึ้น → EUR/USD, GBP/USD มักลง (สวนทาง)
+- DXY ขึ้น → USD/JPY, USD/CHF มักขึ้น (ไปทางเดียว)
+- เหตุผล: Quote currency vs Base currency
+[TEXT ON SCREEN: ตาราง Correlation สรุป]
+
+[6:30-8:30] SECTION 4 — ตัวอย่างจริง สัปดาห์นี้
+- DXY อยู่ที่ ~99.60 ใกล้ 100 = High 10 เดือน
+- เหตุผล: FOMC คาดว่า hold ดอกเบี้ยที่ 3.50-3.75% / GDP Q4 ต่ำกว่าคาด / ตะวันออกกลาง
+- ผลที่เห็น: EUR/USD ถูกกด, Gold ร่วงจาก ATH, USD/JPY มีแรงดัน
+- สอนวิธีดู: เปิด TradingView → DXY → เทียบกับคู่ที่จะเทรด
+[SCREEN RECORDING: TradingView แสดง DXY chart + compare EUR/USD]
+
+[8:30-9:30] SECTION 5 — ข้อจำกัดของ DXY ที่ต้องรู้
+- น้ำหนักไม่ update ตั้งแต่ปี 1973
+- ไม่มี CNY ทั้งที่จีนเป็นคู่ค้าอันดับ 1 ของสหรัฐ
+- EUR ใหญ่เกินไป — ดอลลาร์อาจแข็งกับ AUD/NZD แต่ DXY ไม่สะท้อน
+- ดังนั้น: ใช้ DXY เป็น "เข็มทิศ" ไม่ใช่ "คำตอบ"
+[TEXT ON SCREEN: "DXY = เข็มทิศ ไม่ใช่คำตอบ"]
+
+[9:30-10:30] SECTION 6 — สรุป Actionable Steps
+1. เปิด Chart DXY ไว้ข้างๆ ตลอดเวลาเทรด (TradingView ฟรี)
+2. ก่อนเทรดคู่ที่มี USD → ดู DXY ก่อนเสมอ
+3. จำ Correlation พื้นฐาน: EUR/USD สวน DXY, USD/JPY ตาม DXY
+4. อย่า Short ทุกคู่แค่เพราะ DXY แข็ง — ดูกราฟคู่นั้นๆ ด้วย
+[TEXT ON SCREEN: 4 ข้อ checklist]
+
+[10:30-11:00] RISK WARNING + CTA
+"⚠️ การเทรด Forex มีความเสี่ยง อาจขาดทุนได้ ควรศึกษาให้ดีก่อนลงทุนด้วยเงินจริง
+ถ้าชอบวิดีโอนี้ กด Like + Subscribe แล้วเปิดกระดิ่งให้ Kiki ด้วยนะครับ
+วิดีโอหน้า Kiki จะสอนเรื่อง RSI Divergence จับจุดกลับตัวบน Gold
+ห้ามพลาด!"
+[END SCREEN: Subscribe + วิดีโอถัดไป]
+
+========================================
+📝 Upload Settings:
+- Title: Dollar แข็ง = คู่เงินทุกคู่เจ็บ? เข้าใจ DXY ครั้งเดียวเทรดได้ทุกคู่ | KikiTrades
+- Tags: DXY, Dollar Index, สอนเทรด, Forex Education, KikiTrades, เทรดเดอร์มือใหม่, USD, FOMC, ค่าเงิน, วิเคราะห์ Forex
+- Category: Education
+- Thumbnail: กราฟ DXY + ลูกศรชี้ขึ้น + text "DXY คืออะไร?"

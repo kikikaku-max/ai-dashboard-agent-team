@@ -1,0 +1,111 @@
+═══════════════════════════════════════════
+YOUTUBE LONG-FORM VIDEO OUTLINE
+หัวข้อ: Flash PMI คืออะไร? วิธีอ่านตัวเลขที่ขยับตลาดก่อนใคร
+ความยาวเป้าหมาย: 10-12 นาที
+═══════════════════════════════════════════
+
+SUGGESTED TITLE (A/B Test):
+A: "Flash PMI คืออะไร? วิธีอ่านตัวเลขที่ขยับ EUR, GBP, USD ก่อนใคร [สอนมือใหม่]"
+B: "PMI กระทบ Forex ยังไง? 5 วิธีเตรียมตัวก่อนข่าวสำคัญ — KikiTrades สอนเทรด"
+
+DESCRIPTION (สำหรับ YouTube):
+Flash PMI คืออะไร? ทำไมถึงกระทบตลาด Forex แรงกว่า PMI ปกติ? ในวิดีโอนี้ KikiTrades จะสอนตั้งแต่พื้นฐาน PMI คืออะไร, Flash PMI ต่างกันยังไง, วิธีอ่านตัวเลขเทียบ Forecast, และวิธีเตรียมตัวก่อนข่าวออกจริง พร้อมตัวอย่างจาก Event วันอังคาร 24 มี.ค. 2026
+
+⚠️ การเทรด Forex มีความเสี่ยง อาจขาดทุนได้ ควรศึกษาให้ดีก่อนลงทุนด้วยเงินจริง
+
+Timestamps:
+[ใส่ตาม outline ด้านล่าง]
+
+TAGS:
+Flash PMI, PMI คืออะไร, Forex PMI, Economic Indicator Forex, สอนเทรด Forex, KikiTrades, Forex มือใหม่, วิธีเทรดข่าว, Flash PMI EUR, Flash PMI GBP, EUR/USD PMI, GBP/USD PMI, ข่าว Forex, Economic Calendar Forex, ตัวเลขเศรษฐกิจ Forex, Forex Thailand, สอนเทรดForex ภาษาไทย
+
+THUMBNAIL CONCEPT:
+- Background: กราฟ EUR/USD หรือ GBP/USD วิ่งแรง
+- ตัวเลข "50" ขนาดใหญ่กลางภาพ (ที่เส้นแบ่ง expansion/contraction)
+- Text: "Flash PMI คืออะไร?" + "วันอังคารนี้ ระวัง!"
+- สีธีม: KikiTrades (navy/gold)
+- ใบหน้าผู้สอนซ้ายหรือขวา (หากมี facecam)
+
+───────────────────────────────────────────
+OUTLINE + TIMESTAMPS
+───────────────────────────────────────────
+
+[0:00–0:45] HOOK + INTRO (~45 วินาที)
+• เปิดด้วยภาพกราฟที่วิ่ง spike แรงๆ
+• ถาม: "เคยเห็นตลาดวิ่ง 50-80 pip แบบไม่รู้สาเหตุไหม?"
+• บอกว่านั่นอาจเป็น Flash PMI ที่คุณพลาดไป
+• Preview: วิดีโอนี้จะสอน PMI ตั้งแต่พื้นฐาน + วิธีเตรียมตัวจริง
+• [TEXT ON SCREEN: Flash PMI อธิบายครั้งเดียวจบ]
+
+[0:45–2:30] SECTION 1: PMI พื้นฐาน — คืออะไร ทำไมสำคัญ (~1:45 นาที)
+• PMI = Purchasing Managers' Index = ดัชนีผู้จัดการฝ่ายจัดซื้อ
+• อธิบายว่าทำไมต้องถาม "ผู้จัดการฝ่ายจัดซื้อ" — เพราะรู้ก่อนใคร
+• S&P Global สำรวจ บริษัทใหญ่ → รวมออกเป็นดัชนีตัวเดียว
+• เปรียบ analogy: "เทอร์โมมิเตอร์เศรษฐกิจ"
+• [CHART: scale 0-100 เน้น 50 เป็น baseline]
+• สรุป: > 50 = ดี, < 50 = แย่, เทียบ Forecast เสมอ
+• PMI มี 2 ส่วนหลัก: Manufacturing PMI + Services PMI
+
+[2:30–4:00] SECTION 2: Flash PMI ต่างจาก PMI Final ยังไง (~1:30 นาที)
+• Timeline: Flash PMI ออกปลายเดือนปัจจุบัน vs Final ออกต้นเดือนถัดไป
+• Flash = ~85% ของข้อมูล, Final = 100%
+• ทำไม Flash กระทบแรงกว่า: เพราะเป็น "ข้อมูลชุดแรก" ที่ตลาดเห็น
+• [TABLE: Flash vs Final — ความต่างในเรื่อง Timing, Accuracy, Market Impact]
+• ตัวอย่าง: ถ้า Flash PMI ออกมาแตกต่างจาก Final ที่ตามมา ตลาดจะ adjust อีกรอบ แต่ impact น้อยกว่า
+
+[4:00–5:45] SECTION 3: วิธีอ่าน Flash PMI ให้เป็น (~1:45 นาที)
+• หลัก 3 ข้อ:
+  1. ดูตัวเลข Absolute (> 50 vs < 50 vs trend เดิม)
+  2. เทียบกับ Consensus — นี่คือจุดที่ตลาดวิ่ง
+  3. ดู Trend ต่อเนื่อง (ขึ้น/ลงต่อเนื่องจากเดือนก่อน)
+• [ตัวอย่าง live: เปิด Forex Factory แสดง Forecast vs Actual]
+• ตัวอย่าง scenario:
+  - EUR Manufacturing PMI คาด 48.5 → จริง 50.2 = EUR แข็งแรง
+  - GBP Services PMI คาด 52.0 → จริง 49.8 = GBP อ่อน (ข้ามเส้น 50 ลงมา)
+• [CHART: กราฟ EUR/USD ช่วงออก PMI เดือนก่อน เปรียบเทียบ Forecast vs Actual vs Price Movement]
+
+[5:45–7:30] SECTION 4: Event วันอังคาร 24 มี.ค. 2026 + บริบทตลาด (~1:45 นาที)
+• Rundown 4 ประเทศ พร้อมเวลาไทย:
+  - 15:30 น. DE Manufacturing + Services PMI
+  - ~16:00 น. EU Manufacturing + Services PMI
+  - ~16:30 น. GBP Manufacturing + Services PMI
+  - 21:45 น. US Manufacturing + Services PMI
+• บริบทตลาดปัจจุบัน: หลัง Fed คง rate + วิกฤตฮอร์มุซ ตลาดต้องการ confirmation ว่าเศรษฐกิจจริงๆ ยังดีไหม
+• Scenario Analysis:
+  - ยุโรป PMI ดี + US PMI แย่ → EUR/USD โอกาสขึ้น
+  - ยุโรป PMI แย่ + US PMI ดี → EUR/USD ลง, USD แข็ง
+  - ทุกประเทศแย่ → Safe haven flows: JPY, CHF, ทอง
+• [MAP/INFOGRAPHIC: เงินไหลไปไหนใน scenario ต่างๆ]
+
+[7:30–9:15] SECTION 5: วิธีเตรียมตัวก่อนข่าว PMI — 5 ขั้นตอน (~1:45 นาที)
+1. เปิด Economic Calendar เช็คเวลาแม่น (Forex Factory หรือ DailyFX)
+2. ดู Consensus ล่วงหน้า — จดเลข Forecast ไว้
+3. ลด Lot Size เหลือ 50% ก่อนช่วงข่าวออก
+4. ตั้ง Stop Loss ก่อนเสมอ — ระวัง slippage
+5. รอ 15 นาทีหลังข่าวออก ให้ตลาดนิ่งก่อน
+• [BONUS TIP: ถ้าไม่แน่ใจ — ไม่เทรดช่วงข่าวเลยก็ได้ ไม่ผิด]
+• [DEMO: แสดงตัวอย่าง Forex Factory + วิธีใส่ events ใน chart platform]
+
+[9:15–10:30] SECTION 6: สรุป + Q&A Preview (~1:15 นาที)
+• ทบทวน 5 ประเด็นหลัก
+• PMI: เทอร์โมมิเตอร์เศรษฐกิจ, เส้น 50, เทียบ Forecast
+• Flash PMI: ออกก่อน = กระทบแรงกว่า
+• วันอังคาร 24 มี.ค.: 4 ประเทศพร้อมกัน ระวังตลาดผันผวน
+• เตรียมตัว: ดู calendar, ลด lot, ตั้ง SL, รอ 15 นาที
+• บอกว่า comment ถามได้เรื่องอะไรก็ได้
+• ⚠️ Risk warning
+
+[10:30–11:30] OUTRO + CTA (~1 นาที)
+• Subscribe + กดกระดิ่ง KikiTrades
+• บอกว่าสัปดาห์นี้มีอะไรน่าติดตามอีก (CPI UK/AUS, DST Change)
+• [END CARD: แนะนำวิดีโอต่อไป + Subscribe button]
+
+───────────────────────────────────────────
+PRODUCTION NOTES
+───────────────────────────────────────────
+- ใช้ screen recording แสดง Forex Factory จริง เพื่อ practical feel
+- แทรกกราฟจริงประกอบทุก section
+- Overlay text ตัวเลขสำคัญด้วยสีทองบน background มืด
+- ควร record ก่อนวันอังคาร 24 มี.ค. เพื่อ timely content
+- ถ้ามีเวลา: เพิ่ม "After PMI" vlog สั้นๆ ว่าผลออกมายังไง
+═══════════════════════════════════════════

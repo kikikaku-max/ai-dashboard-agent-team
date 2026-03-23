@@ -1,0 +1,37 @@
+📱 KikiTrades — YouTube Shorts / TikTok Script
+หัวข้อ: DXY คืออะไร? อธิบายใน 60 วินาที
+ความยาว: ~55 วินาที
+========================================
+
+[0:00-0:03] — HOOK
+🎤 Voiceover: "DXY ทำ High 10 เดือน — แต่ DXY คืออะไร?"
+[TEXT ON SCREEN: "DXY คืออะไร? 🤔"]
+[B-ROLL: กราฟ DXY พุ่งขึ้น]
+
+[0:03-0:12] — อธิบายพื้นฐาน
+🎤 Voiceover: "DXY คือเทอร์โมมิเตอร์วัดความแข็งของดอลลาร์ เทียบกับ 6 สกุลเงินหลัก DXY ขึ้น เท่ากับ ดอลลาร์แข็ง DXY ลง เท่ากับ ดอลลาร์อ่อน"
+[TEXT ON SCREEN: "DXY ↑ = USD แข็ง 💪" → "DXY ↓ = USD อ่อน"]
+
+[0:12-0:22] — จุดสำคัญ
+🎤 Voiceover: "สิ่งที่มือใหม่ไม่รู้คือ ยูโรกินน้ำหนักถึง 57 เปอร์เซ็นต์ เกินครึ่งเลย ที่เหลือคือ เยน ปอนด์ แคนาดา สวีเดน สวิส"
+[TEXT ON SCREEN: Pie chart แสดงน้ำหนัก EUR 57.6%]
+
+[0:22-0:38] — วิธีใช้จริง
+🎤 Voiceover: "เอาไปใช้ยังไง? ง่ายมาก ก่อนเทรดคู่ที่มี USD ดู DXY ก่อน ถ้า DXY ขึ้น มักกด EUR/USD GBP/USD ลง แต่ดัน USD/JPY ขึ้น ตอนนี้ DXY อยู่ที่ 99 จุด 6 ใกล้แตะ 100 จากผล FOMC คืนนี้"
+[TEXT ON SCREEN: "DXY ↑ → EUR/USD ↓" → "DXY ↑ → USD/JPY ↑"]
+[B-ROLL: กราฟ EUR/USD กับ DXY วิ่งสวนกัน]
+
+[0:38-0:48] — Tip
+🎤 Voiceover: "Tip ใช้ได้เลย เปิด TradingView พิมพ์ DXY ดู chart ฟรี เอาไว้เป็นเข็มทิศก่อนเทรดทุกครั้ง"
+[TEXT ON SCREEN: "เปิด TradingView → พิมพ์ DXY 📊"]
+
+[0:48-0:55] — CTA + Risk Warning
+🎤 Voiceover: "Follow KikiTrades เพื่อเรียนรู้ Forex ทุกวัน การเทรดมีความเสี่ยงนะครับ ศึกษาให้ดีก่อนลงทุนจริง"
+[TEXT ON SCREEN: "Follow @KikiTrades" + "⚠️ การเทรดมีความเสี่ยง"]
+
+========================================
+📝 Upload Settings:
+- Title: DXY คืออะไร? อธิบายใน 60 วิ #forex #สอนเทรด
+- Tags: #KikiTrades #forex #สอนเทรด #fyp #foryou #trading #DXY #DollarIndex #เทรดเดอร์มือใหม่ #ForexTH
+- Thumbnail: จับภาพ DXY chart + text "DXY คืออะไร?"
+- Music: Upbeat, low volume background
